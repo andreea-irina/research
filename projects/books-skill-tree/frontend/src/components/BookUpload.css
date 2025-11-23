@@ -1,0 +1,71 @@
+.book-upload {
+  margin-bottom: 2rem;
+}
+
+.book-upload h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: #2d3748;
+}
+
+.book-upload .description {
+  color: #718096;
+  margin-bottom: 1.5rem;
+}
+
+.dropzone {
+  border: 3px dashed #cbd5e0;
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f7fafc;
+}
+
+.dropzone:hover {
+  border-color: #667eea;
+  background: #edf2f7;
+}
+
+.dropzone.active {
+  border-color: #667eea;
+  background: #e6f2ff;
+}
+
+.dropzone.uploading {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.dropzone svg {
+  color: #667eea;
+  margin-bottom: 1rem;
+}
+
+.dropzone p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+}
+
+.dropzone .file-types {
+  font-size: 0.875rem;
+  color: #a0aec0;
+}
+
+.message {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.message.success {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.message.error {
+  background: #fed7d7;
+  color: #c53030;
+}

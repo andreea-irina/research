@@ -1,0 +1,17 @@
+{
+  "name": "research-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo for small research projects",
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "books-skill-tree:dev": "npm run dev --workspace=books-skill-tree-backend & npm run dev --workspace=books-skill-tree-frontend",
+    "books-skill-tree:backend": "npm run dev --workspace=books-skill-tree-backend",
+    "books-skill-tree:frontend": "npm run dev --workspace=books-skill-tree-frontend"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
